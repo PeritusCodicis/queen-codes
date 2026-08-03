@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QUEEN BASSEY BASSEY | DIGITAL MARKETER</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(-45deg,#6a11cb,#2575fc,#ff4b2b,#ff416c);
+background-size:400% 400%;
+animation:bgMove 15s ease infinite;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.container{
+width:95%;
+max-width:900px;
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(15px);
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.35);
+text-align:center;
+margin:auto;
+}
+.profile{
+width:130px;
+height:130px;
+border-radius:50%;
+border:5px solid white;
+object-fit:cover;
+box-shadow:0 0 20px rgba(255,255,255,.5);
+}
+
+h1{
+color:#fff;
+margin-top:15px;
+font-size:30px;
+}
+
+.subtitle{
+color:white;
+opacity:.9;
+margin-top:5px;
+margin-bottom:25px;
+}
+
+.button{
+display:block;
+width:100%;
+padding:18px;
+margin:14px 0;
+border-radius:18px;
+font-size:18px;
+font-weight:bold;
+text-decoration:none;
+color:white;
+transition:.3s;
+box-shadow:0 8px 20px rgba(0,0,0,.3);
+}
+
+.button:hover{
+transform:translateY(-3px) scale(1.02);
+}
+
+.bioBtn{
+background:linear-gradient(45deg,#ff9800,#ff5722);
+cursor:pointer;
+}
+
+.whatsapp{
+background:linear-gradient(45deg,#25D366,#128C7E);
+}
+
+.selar{
+background:linear-gradient(45deg,#ff006e,#ff4d6d);
+}
+
+.youtube{
+background:linear-gradient(45deg,#ff0000,#b31217);
+}
+
+.facebook{
+background:linear-gradient(45deg,#1877F2,#00A2FF);
+}
+
+.bio{
+display:none;
+background:white;
+color:#333;
+padding:18px;
+border-radius:15px;
+margin-top:12px;
+line-height:1.8;
+animation:fade .4s;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(-10px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+footer{
+margin-top:25px;
+color:white;
+font-size:14px;
+opacity:.9;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<img src="profile.jpg" class="profile" alt="queen bassey">
+
+<h1>👑 DIGITAL QUEEN</h1>
+
+<p class="subtitle">
+Digital Marketer • Online Entrepreneur. Online Survey Expert
+</p>
+
+<div class="button bioBtn" onclick="showBio()">
+📖 MY BIO
+</div>
+
+<div class="bio" id="bio">
+
+<b>Hi, My name is QUEEN</b> I am a Digital marketer dedicated to helping people discover legitimate online income opportunities. I have 2 years experience on online business. i am Passionate about digital growth, i share simple strategies, trusted resources, and practical tips to help beginners start earning online. connect with me using phone numbers: 08020971169, +2348020971169, 09066810182.   Email address:basseyqueenbassey2018@gmail.com 
+
+</div>
+
+<a class="button whatsapp"
+href="https://chat.whatsapp.com/DVm7L7KjmcZ2zIFyzXWWSz?s=cl&p=a&ilr=1"
+target="_blank">
+
+💬 JOIN MY WHATSAPP CLASS
+
+</a>
+
+<a class="button selar"
+href="https://selar.com/p/438020?affiliate=wyyx"
+target="_blank">
+
+🔥 GET PAID TO CHAT WITH 
+FOREIGNERS
+
+</a>
+
+<a class="button youtube"
+href="https://youtube.com/@queen_bassey1?si=0K5jvvvIiZUFGAzF"
+target="_blank">
+
+▶️ SUBSCRIBE ON YOUTUBE
+
+</a>
+
+<a class="button facebook"
+href="https://www.facebook.com/profile.php?id=100094396148408"
+target="_blank">
+
+📘 FOLLOW ME ON FACEBOOK
+
+</a>
+
+<footer>
+
+❤️ @ DIGITAL QUEEN ❤️
+
+</footer>
+
+</div>
+
+<script>
+
+function showBio(){
+
+var bio=document.getElementById("bio");
+
+if(bio.style.display==="block"){
+
+bio.style.display="none";
+
+}else{
+
+bio.style.display="block";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
